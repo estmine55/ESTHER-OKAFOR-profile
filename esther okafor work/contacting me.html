@@ -1,0 +1,110 @@
+
+<section class="contact section-wrap section-pad" id="contact">
+  <div class="contact-panel">
+    <div class="contact-copy">
+      <div class="eyebrow"><span class="eyebrow-line"></span> YOUR TURN</div>
+      <h2>Good things begin<br>with a <em>conversation.</em></h2>
+      <p>Have an idea, a collaboration in mind, or simply want to say hello? I'd love to hear from you.</p>
+
+      <button class="button button-cream" id="openContact">
+        Email Esther <span>↗</span>
+      </button>
+
+      <small class="email-note">chibuezeochea@gmail.com</small>
+    </div>
+
+    <div class="contact-art">
+      <div class="art-circle circle-one"></div>
+      <div class="art-circle circle-two"></div>
+      <div class="art-card">
+        <span>STAY CURIOUS</span>
+        <div class="art-spark">✳</div>
+        <p>Keep learning.<br>Keep becoming.</p>
+        <small>— Esther</small>
+      </div>
+      <span class="art-orbit orbit-one"></span>
+      <span class="art-orbit orbit-two"></span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT DIALOG -->
+<dialog id="contactDialog" class="contact-dialog">
+  <div class="dialog-content">
+
+    <button type="button" class="dialog-close" id="closeContact" aria-label="Close dialog">
+      &times;
+    </button>
+
+    <div class="eyebrow">
+      <span class="eyebrow-line"></span> LET'S CONNECT
+    </div>
+
+    <h2>Start a <em>conversation.</em></h2>
+
+    <p class="dialog-intro">
+      I'd love to hear from you. Please fill in your details and tell me
+      a little about why you're reaching out.
+    </p>
+
+    <form
+      id="contactForm"
+      action="https://formsubmit.co/YOUR_EMAIL_HERE"
+      method="POST"
+    >
+
+      <input type="hidden" name="_subject" value="New Contact Message from Your Portfolio">
+      <input type="hidden" name="_template" value="table">
+
+      <div class="form-group">
+        <label for="contactName">Full Name *</label>
+        <input
+          type="text"
+          id="contactName"
+          name="Name"
+          placeholder="Enter your full name"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="contactEmail">Email Address *</label>
+        <input
+          type="email"
+          id="contactEmail"
+          name="Email"
+          placeholder="Enter your email address"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="contactPhone">Phone Number *</label>
+        <input
+          type="tel"
+          id="contactPhone"
+          name="Phone Number"
+          placeholder="Enter your phone number"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="contactReason">Reason for Contacting *</label>
+        <textarea
+          id="contactReason"
+          name="Reason for Contacting"
+          rows="4"
+          placeholder="Tell me about your idea, project, collaboration or enquiry..."
+          required
+        ></textarea>
+      </div>
+
+      <button type="submit" class="button button-cream submit-contact">
+        Send Message <span>↗</span>
+      </button>
+
+      <small class="form-note">* All fields are required.</small>
+    </form>
+  </div>
+</dialog>
